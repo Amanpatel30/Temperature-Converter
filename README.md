@@ -10,4 +10,4 @@ A simple JavaScript utility for converting temperatures between Celsius and Fahr
 
 ## Project URL
 
-https://roadmap.sh/projects/temperature-converter
+https://roadmap.sh/projects/js-temperature-converter
